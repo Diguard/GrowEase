@@ -2,6 +2,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Montserrat", sans-serif;
   line-height: 1.2;
@@ -48,5 +52,11 @@ img {
 @media screen and (min-width: $tablet) and (min-width: $desktop) {
   [id] {
     scroll-margin-top: 87px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }

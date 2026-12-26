@@ -16,7 +16,6 @@
   }
 }
 
-
 .footer__logo {
   display: inline-flex;
   justify-content: center;
@@ -28,7 +27,7 @@
   background-color: $secondary;
   border-radius: 30px;
   text-align: center;
-
+  text-decoration: none;
 
   @media screen and (min-width: 376px) and (max-width: 1439px) {
     width: 138px;
@@ -41,7 +40,6 @@
     font-style: italic;
     font-weight: 700;
     font-size: 24px;
-    text-decoration: none;
 
     @media screen and (min-width: 376px) and (max-width: 1439px) {
       font-size: 18px;
@@ -263,7 +261,9 @@
     font-weight: 600;
     color: $secondary;
 
-    transition: background-color 0.3s ease, transform 0.2s ease;
+    transition:
+      background-color 0.3s ease,
+      transform 0.2s ease;
 
     &:hover {
       background-color: darken($primary, 10%);

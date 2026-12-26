@@ -9,13 +9,16 @@
   background-color: $secondary;
   border-radius: 16px;
   text-align: center;
+  text-decoration: none;
 
-  transition: background-color 0.3s ease, transform 0.2s ease;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
 
-    &:hover {
-      background-color: darken($secondary, 1%);
-      transform: scale(1.05);
-    }
+  &:hover {
+    background-color: darken($secondary, 1%);
+    transform: scale(1.05);
+  }
 
   @media screen and (min-width: $tablet) {
     width: 116px;
@@ -61,7 +64,7 @@
     height: 16px;
   }
 
-   @media screen and (min-width: $desktop) {
+  @media screen and (min-width: $desktop) {
     width: 20px;
     height: 23px;
   }

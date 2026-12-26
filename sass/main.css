@@ -2,6 +2,10 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Montserrat", sans-serif;
   line-height: 1.2;
@@ -51,6 +55,11 @@ img {
     scroll-margin-top: 87px;
   }
 }
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
 .logo {
   display: inline-flex;
   justify-content: center;
@@ -60,6 +69,7 @@ img {
   background-color: #ffffff;
   border-radius: 16px;
   text-align: center;
+  text-decoration: none;
   transition: background-color 0.3s ease, transform 0.2s ease;
 }
 .logo:hover {
@@ -2511,6 +2521,7 @@ button[type=submit].is-disabled button[type=submit][disabled] {
   background-color: #ffffff;
   border-radius: 30px;
   text-align: center;
+  text-decoration: none;
 }
 @media screen and (min-width: 376px) and (max-width: 1439px) {
   .footer__logo {
@@ -2524,7 +2535,6 @@ button[type=submit].is-disabled button[type=submit][disabled] {
   font-style: italic;
   font-weight: 700;
   font-size: 24px;
-  text-decoration: none;
 }
 @media screen and (min-width: 376px) and (max-width: 1439px) {
   .footer__logo-text {

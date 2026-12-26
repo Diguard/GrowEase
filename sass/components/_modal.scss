@@ -197,8 +197,7 @@
   fill: $primary;
 }
 
-.form__button,
-button[type="submit"] {
+.form__button {
   @include flex-center;
 
   width: 117px;
